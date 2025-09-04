@@ -28,13 +28,13 @@ Users should be able to:
 
 ### Screenshot
 
-![Screenshot](./screenshot-rating.jpg)
-![Screenshot](./screenshot-result.jpg)
+![Screenshot](./screenshot-rating.png)
+![Screenshot](./screenshot-result.png)
 
 ### Links
 
-- Solution URL: [My solution]()
-- Live Site URL: [Live site URL]()
+- Solution URL: [My solution](https://www.frontendmentor.io/solutions/interactive-rating-component-with-css-and-js-Qe5dEHxhFe)
+- Live Site URL: [Live site URL](https://interactive-rating-componentjiah.netlify.app/)
 
 ## My process
 
