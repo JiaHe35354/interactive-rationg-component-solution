@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Overpass:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="script.js"></script>
+
+    <title>Frontend Mentor | Interactive rating component</title>
+  </head>
+  <body>
+    <main>
+      <div class="container option-container">
+        <div class="icon mb-lg">
+          <img src="images/icon-star.svg" alt="Star icon" />
+        </div>
+        <h1 class="heading mb-sm">How did we do?</h1>
+        <p class="description mb-sm">
+          Please let us know how we did with your support request. All feedback
+          is appreciated to help us improve our offering!
+        </p>
+        <form action="#">
+          <div class="options mb-lg">
+            <input type="radio" id="rate1" name="rating" value="1" />
+            <label for="rate1">1</label>
+
+            <input type="radio" id="rate2" name="rating" value="2" />
+            <label for="rate2">2</label>
+
+            <input type="radio" id="rate3" name="rating" value="3" />
+            <label for="rate3">3</label>
+
+            <input type="radio" id="rate4" name="rating" value="4" />
+            <label for="rate4">4</label>
+
+            <input type="radio" id="rate5" name="rating" value="5" />
+            <label for="rate5">5</label>
+          </div>
+          <button class="btn">submit</button>
+        </form>
+      </div>
+
+      <div class="container result-container visually-hidden">
+        <img
+          src="images/illustration-thank-you.svg"
+          alt="A thank you illustration"
+          width="162"
+          height="108"
+          class="img mb-lg"
+        />
+        <p class="result mb-lg" id="result"></p>
+
+        <h1 class="heading mb-sm">Thank you!</h1>
+        <p class="description">
+          We appreciate you taking the time to give a rating. If you ever need
+          more support, don't hesitate to get in touch!
+        </p>
+      </div>
+    </main>
+
+    <div class="attribution">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge" target="_blank"
+        >Frontend Mentor</a
+      >. Coded by
+      <a href="https://www.frontendmentor.io/profile/JiaHe35354" target="_blank"
+        >Jia He</a
+      >
+    </div>
+  </body>
+</html>
